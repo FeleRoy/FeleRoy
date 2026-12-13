@@ -14,5 +14,4 @@ I am a developer from Voronezh. Previously, I worked on Python projects - writin
 
 
 ## 📊Statistics
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=FeleRoy)](https://github.com/ashutosh00710/github-readme-activity-graph)
- 
+[![Ashutosh's github activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=FeleRoy)](https://github.com/ashutosh00710/github-readme-activity-graph)
